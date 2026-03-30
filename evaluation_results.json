@@ -1,0 +1,2202 @@
+[
+  {
+    "question": "What is the circumference of the Earth as considered for EASA navigation calculations?",
+    "expected": null,
+    "answer": "Answer:\n21 600 NM \n\nCitations:\n- , Page 2",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 37,
+        "score": 0.9,
+        "snippet": "on this course, the Standard (or Admiralty) Nautical Mile of 6080 feet will be used. Figure 2.8 Geodetic and geocentric latitudeFigure 2.9 Geodetic and Geocentric Latitude Conversion Factors 5400 naut..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 37,
+        "score": 0.8,
+        "snippet": "on this course, the Standard (or Admiralty) Nautical Mile of 6080 feet will be used. Figure 2.8 Geodetic and geocentric latitudeFigure 2.9 Geodetic and Geocentric Latitude Conversion Factors 5400 naut..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 37,
+        "score": 0.7,
+        "snippet": "2 31 Great Circles, Rhumb Lines & Directions on the Earth 2 Great Circles, Rhumb Lines & Directions on the Earth mile is longer at the Poles , at about 6108 feet. The amount of curvature is greatest a..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 37,
+        "score": 0.6,
+        "snippet": "2 31 Great Circles, Rhumb Lines & Directions on the Earth 2 Great Circles, Rhumb Lines & Directions on the Earth mile is longer at the Poles , at about 6108 feet. The amount of curvature is greatest a..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 10,
+        "score": 0.5,
+        "snippet": "Direction, Latitude and Longitude 1 4 1Direction, Latitude and Longitude For these reasons, ICAO has adopted WGS 84 as the world standard. In modern navigation systems, position information is correct..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What are the cardinal points on a compass?",
+    "expected": null,
+    "answer": "This information is not available in the provided document(s).",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Instruments.pdf",
+        "page": 638,
+        "score": 0.9,
+        "snippet": "about west c. no turn d. a turn to south 1 Mark 11. To improve the horizontality of a compass, the magnet assembly is suspended from a point: a. on the centre line of the magnet b. below the centre of..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Instruments.pdf",
+        "page": 638,
+        "score": 0.8,
+        "snippet": "about west c. no turn d. a turn to south 1 Mark 11. To improve the horizontality of a compass, the magnet assembly is suspended from a point: a. on the centre line of the magnet b. below the centre of..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Instruments.pdf",
+        "page": 128,
+        "score": 0.7,
+        "snippet": "chapter. Various liquids, including alcohol, have been used. The main properties required of a compass liquid are: \u2022 Low coefficient of expansion \u2022 Low viscosity \u2022 Transparency \u2022 Low freezing point \u2022 ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Instruments.pdf",
+        "page": 128,
+        "score": 0.6,
+        "snippet": "chapter. Various liquids, including alcohol, have been used. The main properties required of a compass liquid are: \u2022 Low coefficient of expansion \u2022 Low viscosity \u2022 Transparency \u2022 Low freezing point \u2022 ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 125,
+        "score": 0.5,
+        "snippet": "10 119 The Direct Indicating Compass 10 The Direct Indicating Compass The Magnetic Compass A compass is an instrument designed to indicate direction on the surface of the earth, relative to some known..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the abbreviation for True direction in navigation?",
+    "expected": null,
+    "answer": "Answer:\nSexagesimal \n\nCitation: \n- Figure 1.3 Earth\u2019s rotation \u2018plan view\u2019",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 483,
+        "score": 0.9,
+        "snippet": "or compass north, abbreviations being Hdg(T), Hdg(M), Hdg(C). \u2022 If Hdg(M) is given, it must be converted to true by taking into account the variation on the chart. \u2022 If Hdg(C) is given, it must be con..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 483,
+        "score": 0.8,
+        "snippet": "or compass north, abbreviations being Hdg(T), Hdg(M), Hdg(C). \u2022 If Hdg(M) is given, it must be converted to true by taking into account the variation on the chart. \u2022 If Hdg(C) is given, it must be con..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 11,
+        "score": 0.7,
+        "snippet": "Direction, Latitude and Longitude 1 5 Direction, Latitude and Longitude 1 Figure 1.3 Earth\u2019s rotation \u2018plan view\u2019 Figure 1.4 The system of Cardinal and Quadrantal directions was widely used in maritim..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 11,
+        "score": 0.6,
+        "snippet": "Direction, Latitude and Longitude 1 5 Direction, Latitude and Longitude 1 Figure 1.3 Earth\u2019s rotation \u2018plan view\u2019 Figure 1.4 The system of Cardinal and Quadrantal directions was widely used in maritim..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 90,
+        "score": 0.5,
+        "snippet": "Automatic Direction Finder (ADF) 7 84 7Automatic Direction Finder (ADF)..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is a Great Circle on the Earth?",
+    "expected": null,
+    "answer": "Answer:\nA circle on the surface of the Earth whose centre and radius are those of the Earth itself is called a Great Circle.\n\nCitations:\n- Figure 1.6, Figure 2.1, Page 23",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 13,
+        "score": 0.9,
+        "snippet": "those of the Earth itself is called a Great Circle. It is called \u2018great\u2019 because a disc cut through the Earth in the plane of the Great Circle would have the largest area that can be achieved. Figure ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 13,
+        "score": 0.8,
+        "snippet": "those of the Earth itself is called a Great Circle. It is called \u2018great\u2019 because a disc cut through the Earth in the plane of the Great Circle would have the largest area that can be achieved. Figure ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 29,
+        "score": 0.7,
+        "snippet": "2 23 Great Circles, Rhumb Lines & Directions on the Earth 2 Great Circles, Rhumb Lines & Directions on the Earth A Reminder about Great Circles Great Circle: A circle on the surface of the Earth whose..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 29,
+        "score": 0.6,
+        "snippet": "2 23 Great Circles, Rhumb Lines & Directions on the Earth 2 Great Circles, Rhumb Lines & Directions on the Earth A Reminder about Great Circles Great Circle: A circle on the surface of the Earth whose..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 28,
+        "score": 0.5,
+        "snippet": "Great Circles, Rhumb Lines & Directions on the Earth 2 22 2Great Circles, Rhumb Lines & Directions on the Earth..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the datum for defining Latitude on Earth?",
+    "expected": null,
+    "answer": "Answer:\nGeodetic (or Geographic) Latitude.\n\nCitations:\n- Context, page not specified.",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 16,
+        "score": 0.9,
+        "snippet": "definition of latitude given above is based on the centre of the Earth, namely it is the smaller angle between the line joining the point to the centre of the Earth and the plane of the Equator. This ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 16,
+        "score": 0.8,
+        "snippet": "definition of latitude given above is based on the centre of the Earth, namely it is the smaller angle between the line joining the point to the centre of the Earth and the plane of the Equator. This ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 16,
+        "score": 0.7,
+        "snippet": "Direction, Latitude and Longitude 1 10 1Direction, Latitude and Longitude Figure 1.8 Latitude On Figure 1.8, come in from the Equator to the centre of the Earth. Then, for a Northerly latitude of, say..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 16,
+        "score": 0.6,
+        "snippet": "Direction, Latitude and Longitude 1 10 1Direction, Latitude and Longitude Figure 1.8 Latitude On Figure 1.8, come in from the Equator to the centre of the Earth. Then, for a Northerly latitude of, say..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 10,
+        "score": 0.5,
+        "snippet": "Direction, Latitude and Longitude 1 4 1Direction, Latitude and Longitude For these reasons, ICAO has adopted WGS 84 as the world standard. In modern navigation systems, position information is correct..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the polarization of a radio wave defined by?",
+    "expected": null,
+    "answer": "Answer:\nThe plane of the electric field.\n\nCitations:\n- Properties of Radio Waves 1 4 1, Figure 1.1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 266,
+        "score": 0.9,
+        "snippet": "COMMUNICATIONS 1 c Fas Fez \u2018Where C= 3x10\u00b0 nv sec (sneed of em waves\u2019 light) higher the wavelength, lower the frequency and vise versa. 1 ogtle= 1HZ = 1000 HZ.= 1 KHZ= 10\u00b0 HZ, taulnoesn 1000 KHZ = 1MH..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 266,
+        "score": 0.8,
+        "snippet": "COMMUNICATIONS 1 c Fas Fez \u2018Where C= 3x10\u00b0 nv sec (sneed of em waves\u2019 light) higher the wavelength, lower the frequency and vise versa. 1 ogtle= 1HZ = 1000 HZ.= 1 KHZ= 10\u00b0 HZ, taulnoesn 1000 KHZ = 1MH..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 10,
+        "score": 0.7,
+        "snippet": "Properties of Radio Waves 1 4 1Properties of Radio Waves The resulting EM energy is made up of two components, an electrical (E) field parallel to the wire and a magnetic (H) field perpendicular to th..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 10,
+        "score": 0.6,
+        "snippet": "Properties of Radio Waves 1 4 1Properties of Radio Waves The resulting EM energy is made up of two components, an electrical (E) field parallel to the wire and a magnetic (H) field perpendicular to th..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 7,
+        "score": 0.5,
+        "snippet": "1 1 Chapter Properties of Radio Waves Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 The Radio Navigation Syllabus . . . . . . . . . . . . ...."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the speed of radio waves?",
+    "expected": null,
+    "answer": "Answer:\n300,000,000 ms^-1 (= 300 \u00d7 10^6 ms^-1), or 162,000 nautical miles per second\n\nCitations:\n- Figure 1.3, Page 1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "Properties of Radio Waves 1 6 1Properties of Radio Waves Wavelength The speed of radio waves (c) is the same as the speed of light (which is also EM radiation) and is approximately: 300 000 000 ms-1 (..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "Properties of Radio Waves 1 6 1Properties of Radio Waves Wavelength The speed of radio waves (c) is the same as the speed of light (which is also EM radiation) and is approximately: 300 000 000 ms-1 (..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 16,
+        "score": 0.7,
+        "snippet": "Properties of Radio Waves 1 10 1Properties of Radio Waves..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 16,
+        "score": 0.6,
+        "snippet": "Properties of Radio Waves 1 10 1Properties of Radio Waves..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 8,
+        "score": 0.5,
+        "snippet": "Properties of Radio Waves 1 2 1Properties of Radio Waves..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the frequency range of Very High Frequency (VHF) in civil aviation?",
+    "expected": null,
+    "answer": "Answer:\n30 \u2013 300 MHz \n\nCitations:\n- Properties of Radio Waves, Page 1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 14,
+        "score": 0.9,
+        "snippet": "Properties of Radio Waves 1 8 1Properties of Radio Waves Frequency Bands The radio part of the electromagnetic spectrum extends from 3 kHz to 300 GHz. For convenience it is divided into 8 frequency ba..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 14,
+        "score": 0.8,
+        "snippet": "Properties of Radio Waves 1 8 1Properties of Radio Waves Frequency Bands The radio part of the electromagnetic spectrum extends from 3 kHz to 300 GHz. For convenience it is divided into 8 frequency ba..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 19,
+        "score": 0.7,
+        "snippet": "c. the plane of the electrical or magnetic field dependent on the plane of the aerial d. none of the above 4. If the wavelength of a radio wave is 3.75 metres, the frequency is: a. 80 kHz b. 8 MHz c. ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 19,
+        "score": 0.6,
+        "snippet": "c. the plane of the electrical or magnetic field dependent on the plane of the aerial d. none of the above 4. If the wavelength of a radio wave is 3.75 metres, the frequency is: a. 80 kHz b. 8 MHz c. ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 337,
+        "score": 0.5,
+        "snippet": "aircraft or on the ground c. Only a VHF radio is needed in the aircraft d. It is pilot interpreted, so ATC is not required 4. What is the maximum range at which a VDF station at 325 ft can provide a s..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What standard mass is used for a male passenger on a flight with 20 or more seats (not a holiday charter)?",
+    "expected": null,
+    "answer": "Answer:\n88 kg\n\nCitations:\n- L 254/131, Page 131",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 17,
+        "score": 0.9,
+        "snippet": "with 20 or more passenger seats, these averages apply as re vised standard male and female mass values. 3. On smaller aeroplanes, the following increments must be added to the average passenger mass t..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 17,
+        "score": 0.8,
+        "snippet": "with 20 or more passenger seats, these averages apply as re vised standard male and female mass values. 3. On smaller aeroplanes, the following increments must be added to the average passenger mass t..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 10,
+        "score": 0.7,
+        "snippet": "As an alternative, in cases where the t otal number of passenger seats avail- able is 30 or more, the \u201call adult\u201d mass values in Table 1 are applicable. 2. For the purpose of Table 1, holiday charter ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 10,
+        "score": 0.6,
+        "snippet": "As an alternative, in cases where the t otal number of passenger seats avail- able is 30 or more, the \u201call adult\u201d mass values in Table 1 are applicable. 2. For the purpose of Table 1, holiday charter ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 24,
+        "score": 0.5,
+        "snippet": "and hand baggage must be included 2. infants must be classed as children if they occupy a seat 3. standard masses include infants being carried by an adult 4. table 1, table 2 and table 3 must be used..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the minimum number of aeroplanes to be weighed in a fleet of 10 or more?",
+    "expected": null,
+    "answer": "Answer:\n(n + 51)/10 \n\nCitations:\n- EU-OPS 1 - Extract, page 3",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.9,
+        "snippet": "certain number of aeroplanes define d in the Table below: Number of aeroplanes in the fleet Minimum number of weighings 2o r3 N 4 to 9 (n + 3)/2 10 or more (n + 51)/10 (ii) In choosing the aeroplanes ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.8,
+        "snippet": "certain number of aeroplanes define d in the Table below: Number of aeroplanes in the fleet Minimum number of weighings 2o r3 N 4 to 9 (n + 3)/2 10 or more (n + 51)/10 (ii) In choosing the aeroplanes ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.7,
+        "snippet": "EU-OPS 1 - Extract 1 8 1EU-OPS 1 - Extract (C) To add an aeroplane to a fleet operated with fleet values, the operator m ust verify by weighing or com- putation that its actual values fall within the ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.6,
+        "snippet": "EU-OPS 1 - Extract 1 8 1EU-OPS 1 - Extract (C) To add an aeroplane to a fleet operated with fleet values, the operator m ust verify by weighing or com- putation that its actual values fall within the ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 26,
+        "score": 0.5,
+        "snippet": "out a. 1 and 3 only b. 1, 2 and 4 only c. 1, 2 and 3 only d. 1, 3 and 5 only 29. Aeroplane loading: 1. must be performed under the supervision of qualified personnel 2. must be consistent with the dat..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the format of an Air Information Publication (AIP)?",
+    "expected": null,
+    "answer": "Answer:\nThe format of an AIP produced by an ICAO contracting state conforms to a common standard in accordance with the Standards and Recommended Practices (SARP) of Annex 15 to the Convention on International Civil Aviation and with the Aeronautical Information Services Manual (ICAO Doc 8126).\n\nCitations:\n- , Page 1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 115,
+        "score": 0.9,
+        "snippet": "by Airports Authority of India (AAI). AIC shall be published by DGCA. AERONAUTICAL INFORMATION PUBLICATIONS (AIP) AIP are intended primarily to satisfy international requirements for the exchange of a..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 115,
+        "score": 0.8,
+        "snippet": "by Airports Authority of India (AAI). AIC shall be published by DGCA. AERONAUTICAL INFORMATION PUBLICATIONS (AIP) AIP are intended primarily to satisfy international requirements for the exchange of a..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 10,
+        "score": 0.7,
+        "snippet": "Air Information Publications 1 4 1Air Information Publications Format of an AIP The format of an AIP produced by an ICAO contracting state conforms to a common standard in accordance with the Standard..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 10,
+        "score": 0.6,
+        "snippet": "Air Information Publications 1 4 1Air Information Publications Format of an AIP The format of an AIP produced by an ICAO contracting state conforms to a common standard in accordance with the Standard..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 9,
+        "score": 0.5,
+        "snippet": "aviation authority of that country (CAA, FAA, DGAC, etc). It is this national aviation authority which is the primary source. These primary source documents are: Air Information Publication (AIP). A p..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is a NOTAM?",
+    "expected": null,
+    "answer": "Answer:\nA notice distributed by means of telecommunications containing information concerning the establishment, condition or change in any aeronautical facility, service, procedure or hazard, the timely knowledge of which is essential to personnel concerned with flight operations.\n\nCitations:\n- AIP SUPPLEMENT SECTION of the UK AIP, GENERAL (GEN) volume. NOTAM.",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 9,
+        "score": 0.9,
+        "snippet": "AIP SUPPLEMENT SECTION of the UK AIP, GENERAL (GEN) volume. NOTAM. A notice distributed by means of telecommunications containing information concerning the establishment, condition or change in any a..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 9,
+        "score": 0.8,
+        "snippet": "AIP SUPPLEMENT SECTION of the UK AIP, GENERAL (GEN) volume. NOTAM. A notice distributed by means of telecommunications containing information concerning the establishment, condition or change in any a..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 116,
+        "score": 0.7,
+        "snippet": "place as of a given effective date. Origination e A NOTAM shall be originated and issued promptly whenever the information to be distributed is of a temporary nature and of short duration or when oper..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 116,
+        "score": 0.6,
+        "snippet": "place as of a given effective date. Origination e A NOTAM shall be originated and issued promptly whenever the information to be distributed is of a temporary nature and of short duration or when oper..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 122,
+        "score": 0.5,
+        "snippet": "of telecommunication containing information concerning the establishment, condition or change in any aeronautical facility service, procedure or hazard, the timely knowledge of which is essential to p..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the definition of 'Approach Control Service'?",
+    "expected": null,
+    "answer": "Answer:\nThe Approach Control Service is an air traffic control service provided for the arriving and departing controlled flights.\n\nCitations:\n- 150 metres B) 200 metres C) 300 metres, The Approach Control Service is an air traffic control service A) __ provided for the arriving and departing controlled flights",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 71,
+        "score": 0.9,
+        "snippet": "established. b) Approach Control Service: 1) _ by an aerodrome control tower or area control centre when it is necessary or desirable to combine under the responsibility of one unit the functions of t..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 71,
+        "score": 0.8,
+        "snippet": "established. b) Approach Control Service: 1) _ by an aerodrome control tower or area control centre when it is necessary or desirable to combine under the responsibility of one unit the functions of t..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 76,
+        "score": 0.7,
+        "snippet": "150 metres B) 200 metres C) 300 metres The Approach Control Service is an air traffic control service A) __ provided for the arriving and departing controlled flights B) for IFR flights arriving and d..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 76,
+        "score": 0.6,
+        "snippet": "150 metres B) 200 metres C) 300 metres The Approach Control Service is an air traffic control service A) __ provided for the arriving and departing controlled flights B) for IFR flights arriving and d..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 71,
+        "score": 0.5,
+        "snippet": "in airspace Classes A, B, C, D and E; b) to all VFR flights in airspace Classes B, C and D; c) to all special VFR flights; ad to all aerodrome traffic at controlled aerodromes. Provision of air traffi..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the function of an Automatic Terminal Information Service (ATIS)?",
+    "expected": null,
+    "answer": "Answer:\nThe function of an Automatic Terminal Information Service (ATIS) is to pass routine arrival/departure information.\n\nCitations:\n- , Page 1.2",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 73,
+        "score": 0.9,
+        "snippet": "Automatic terminal information service (voice and/or data link) Whenever Voice-ATIS and/or D-ATIS is provided: a) the information communicated shall relate to a single aerodrome; b) the information co..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 73,
+        "score": 0.8,
+        "snippet": "Automatic terminal information service (voice and/or data link) Whenever Voice-ATIS and/or D-ATIS is provided: a) the information communicated shall relate to a single aerodrome; b) the information co..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 73,
+        "score": 0.7,
+        "snippet": "and the identification of the navigation aid is sequenced with the broadcast so that the latter is not obliterated. Voice-ATIS broadcasts shall not be transmitted on the voice channel of an ILS. Whene..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 73,
+        "score": 0.6,
+        "snippet": "and the identification of the navigation aid is sequenced with the broadcast so that the latter is not obliterated. Voice-ATIS broadcasts shall not be transmitted on the voice channel of an ILS. Whene..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 13,
+        "score": 0.5,
+        "snippet": "1 7 Air Information Publications 1 Air Information Publications At busy airfields to alleviate Radio-telephony (RTF) loading on the operational channels, Automatic Terminal Information Service (ATIS) ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the 'Basic T' instrument layout?",
+    "expected": null,
+    "answer": "Answer:\nThe \u2018Basic T\u2019 instrument layout.\n\nCitations:\n- Figure 1.8, The \u2018Basic T\u2019 instrument layout",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.9,
+        "snippet": "to be misread and locating them in a layout that facilitates easy and correct interpretation of the information displayed. Standard layouts came to be adopted. Location The \u2018flying\u2019 instruments which ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.8,
+        "snippet": "to be misread and locating them in a layout that facilitates easy and correct interpretation of the information displayed. Standard layouts came to be adopted. Location The \u2018flying\u2019 instruments which ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Instruments.pdf",
+        "page": 12,
+        "score": 0.7,
+        "snippet": "Characteristics and General Definitions 1 6 1Characteristics and General Definitions Figure 1.8 The \u2018Basic T\u2019 instrument layout Figure 1.9 The basic instrument panel of a Piper PA 34 Seneca..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Instruments.pdf",
+        "page": 12,
+        "score": 0.6,
+        "snippet": "Characteristics and General Definitions 1 6 1Characteristics and General Definitions Figure 1.8 The \u2018Basic T\u2019 instrument layout Figure 1.9 The basic instrument panel of a Piper PA 34 Seneca..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.5,
+        "snippet": "should be provided by a 5 point harness with a negative \u2018@\u2019 strap. Hardware, Displays. Presentation Requirements. The basic choice for type of instrument display is between a digital or an analogue di..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the main constituent of the Earth's atmosphere by volume?",
+    "expected": null,
+    "answer": "Answer:\nNitrogen 78.09% \n\nCitations:\n- The Constituents of the Atmosphere (By Volume), Page 1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 10,
+        "score": 0.9,
+        "snippet": "associated with the lower levels of the atmosphere no longer exist and gravitational separation of the gases occurs. Although the trace of ozone in the atmosphere is important as a shield against ultr..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 10,
+        "score": 0.8,
+        "snippet": "associated with the lower levels of the atmosphere no longer exist and gravitational separation of the gases occurs. Although the trace of ozone in the atmosphere is important as a shield against ultr..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 8,
+        "score": 0.7,
+        "snippet": "The Atmosphere 1 2 1The Atmosphere..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 8,
+        "score": 0.6,
+        "snippet": "The Atmosphere 1 2 1The Atmosphere..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Meteorology full book.pdf",
+        "page": 10,
+        "score": 0.5,
+        "snippet": "gaseous envelope surrounding a heavenly body.\u201d The Constituents of the Atmosphere (By Volume) Nitrogen 78.09% Argon 0.93% Oxygen 20.95% Carbon Dioxide 0.03% Plus traces of: Neon Nitrous Oxide Helium N..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the average height of the tropopause at the Equator?",
+    "expected": null,
+    "answer": "Answer:\n16-18 km \n\nCitations:\n- , Page 23",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 559,
+        "score": 0.9,
+        "snippet": "than 10 km 23. In the areas of the ITCZ why are the heights of the tropopause not reported? a. Because it is too cold b. Because it cannot be measured c. Because it is likely to be above your FL d. Be..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 559,
+        "score": 0.8,
+        "snippet": "than 10 km 23. In the areas of the ITCZ why are the heights of the tropopause not reported? a. Because it is too cold b. Because it cannot be measured c. Because it is likely to be above your FL d. Be..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 11,
+        "score": 0.7,
+        "snippet": "The colder the air, the lower the tropopause. Therefore, temperature variations due to latitude, season, land and sea, will all cause varying heights of the tropopause. There are two locations where t..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 11,
+        "score": 0.6,
+        "snippet": "The colder the air, the lower the tropopause. Therefore, temperature variations due to latitude, season, land and sea, will all cause varying heights of the tropopause. There are two locations where t..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Meteorology full book.pdf",
+        "page": 16,
+        "score": 0.5,
+        "snippet": "Questions 1 10 1Questions Questions 1. How does the height of the tropopause normally vary with latitude in the Northern Hemisphere? a. It decreases from south to north b. It increases from south to n..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the ICAO International Standard Atmosphere (ISA) MSL temperature?",
+    "expected": null,
+    "answer": "Answer:\n+15\u00b0 Celsius\n\nCitations:\n- , Page 3",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "defines an \u2018average\u2019 atmosphere from -5 km (-16 400 ft) to 80 km (262 464 ft). For practical purposes we just need to look at the ISA between mean sea level and 20 km. The ICAO International Standard ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "defines an \u2018average\u2019 atmosphere from -5 km (-16 400 ft) to 80 km (262 464 ft). For practical purposes we just need to look at the ISA between mean sea level and 20 km. The ICAO International Standard ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.7,
+        "snippet": "accurate information regarding high altitude hazards, but it is important that they should be aware of these hazards and prepared to take the necessary re-planning action. The International Standard A..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.6,
+        "snippet": "accurate information regarding high altitude hazards, but it is important that they should be aware of these hazards and prepared to take the necessary re-planning action. The International Standard A..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 41,
+        "score": 0.5,
+        "snippet": "3 35 Air Temperature Measurement 3 Air Temperature Measurement Figure 3.10 The International Standard Atmosphere (ISA) The relevant assumptions are: At Mean Sea Level Pressure 1013.25 hectopascals Tem..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the formula for ISA temperature at a given altitude?",
+    "expected": null,
+    "answer": "Answer:\nISA Temperature = 15 - 2\u00d7 altitude (in 1000 ft)",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 14,
+        "score": 0.9,
+        "snippet": "The Atmosphere 1 8 1The Atmosphere ISA Deviation To determine true altitude and for the assessment of performance data it is necessary to determine the temperature deviation from the ISA at any specif..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 14,
+        "score": 0.8,
+        "snippet": "The Atmosphere 1 8 1The Atmosphere ISA Deviation To determine true altitude and for the assessment of performance data it is necessary to determine the temperature deviation from the ISA at any specif..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 122,
+        "score": 0.7,
+        "snippet": "the Navigation Computer should always give an accurate answer and there is no need to use the formula. In addition, you can use the ambient temperature directly and there is no need to calculate ISA d..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 122,
+        "score": 0.6,
+        "snippet": "the Navigation Computer should always give an accurate answer and there is no need to use the formula. In addition, you can use the ambient temperature directly and there is no need to calculate ISA d..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Meteorology full book.pdf",
+        "page": 138,
+        "score": 0.5,
+        "snippet": "between actual and ISA temperature, and the vertical distance of the aircraft above the altimeter setting datum. \u2022 The height correction is 4 feet per degree Celsius deviation from ISA per 1000 feet. ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the definition of 'Flight Level (FL)'?",
+    "expected": null,
+    "answer": "Answer:\nA surface of constant atmospheric pressure which is related to a specific pressure datum 1013.2 hPa, and is separated from other such surfaces by specific pressure levels.\n\nCitations:\n- Airways 10 148 10Airways \n- DEFINITIONS AND ABBREVIATIONS, Page <not specified>",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 154,
+        "score": 0.9,
+        "snippet": "Airways 10 148 10Airways FLIGHT LEVEL (FL) . A surface of constant atmospheric pressure which is related to a specific pressure datum 1013.2 hPa, and is separated from other such surfaces by specific ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 154,
+        "score": 0.8,
+        "snippet": "Airways 10 148 10Airways FLIGHT LEVEL (FL) . A surface of constant atmospheric pressure which is related to a specific pressure datum 1013.2 hPa, and is separated from other such surfaces by specific ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 14,
+        "score": 0.7,
+        "snippet": "DEFINITIONS AND ABBREVIATIONS Flight Information Region (FIR). An airspace of defined dimensions within which flight information service and alerting service are provided. Flight Information Service (..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 14,
+        "score": 0.6,
+        "snippet": "DEFINITIONS AND ABBREVIATIONS Flight Information Region (FIR). An airspace of defined dimensions within which flight information service and alerting service are provided. Flight Information Service (..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 47,
+        "score": 0.5,
+        "snippet": "two levels or above a level, selected from: a) the Tables of cruising levels, or b) a modified table of cruising levels, when so prescribed for flight above FL 410, except that the correlation of leve..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "If North is defined as 000\u00b0(T), what is the reciprocal direction of 060\u00b0(T)?",
+    "expected": null,
+    "answer": "Answer:\n240\u00b0(T)\n\nCitations:\n- (Context)",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "by R/T or other means. Any direction of less than a 3-figure group should be treated as suspect. For example, 27\u00b0 could be a corruption of 027\u00b0 or 270\u00b0, or even 127\u00b0, 227\u00b0, 327\u00b0, 271\u00b0, 272\u00b0etc. There ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "by R/T or other means. Any direction of less than a 3-figure group should be treated as suspect. For example, 27\u00b0 could be a corruption of 027\u00b0 or 270\u00b0, or even 127\u00b0, 227\u00b0, 327\u00b0, 271\u00b0, 272\u00b0etc. There ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.7,
+        "snippet": "direction, i.e. that direction which is 180\u00b0 opposite to the direction given. Thus, if you are travelling in a direction of 060\u00b0(T), the reciprocal direction is 240\u00b0(T), i.e. 060 \u00b1 180. If a runway ha..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.6,
+        "snippet": "direction, i.e. that direction which is 180\u00b0 opposite to the direction given. Thus, if you are travelling in a direction of 060\u00b0(T), the reciprocal direction is 240\u00b0(T), i.e. 060 \u00b1 180. If a runway ha..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 378,
+        "score": 0.5,
+        "snippet": "direction from A to B is 030\u00b0(T). The answer is (b). Although the question did not ask it, we can also work out the straight line track angle from B to A. In this case, the direction from B to the Nor..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Given a runway direction of 353\u00b0(T), what is the reciprocal runway direction?",
+    "expected": null,
+    "answer": "Answer:\n173\u00b0(T) - 353 \u00b1 180.\n\nCitations:\n- , Page",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "direction, i.e. that direction which is 180\u00b0 opposite to the direction given. Thus, if you are travelling in a direction of 060\u00b0(T), the reciprocal direction is 240\u00b0(T), i.e. 060 \u00b1 180. If a runway ha..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "direction, i.e. that direction which is 180\u00b0 opposite to the direction given. Thus, if you are travelling in a direction of 060\u00b0(T), the reciprocal direction is 240\u00b0(T), i.e. 060 \u00b1 180. If a runway ha..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.7,
+        "snippet": "by R/T or other means. Any direction of less than a 3-figure group should be treated as suspect. For example, 27\u00b0 could be a corruption of 027\u00b0 or 270\u00b0, or even 127\u00b0, 227\u00b0, 327\u00b0, 271\u00b0, 272\u00b0etc. There ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 12,
+        "score": 0.6,
+        "snippet": "by R/T or other means. Any direction of less than a 3-figure group should be treated as suspect. For example, 27\u00b0 could be a corruption of 027\u00b0 or 270\u00b0, or even 127\u00b0, 227\u00b0, 327\u00b0, 271\u00b0, 272\u00b0etc. There ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 559,
+        "score": 0.5,
+        "snippet": "from you TO the headland. However, you are going to have to plot FROM the headland to the aircraft (the headland is on your map \u2013 the aircraft\u2019s position is not!) You therefore plot the reciprocal of ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "If the frequency of a radio wave is 121.5 MHz, what is the wavelength?",
+    "expected": null,
+    "answer": "Answer:\n19.2 cm \n\nCitations:\n- Properties of Radio Waves, Figure 1.3",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 20,
+        "score": 0.9,
+        "snippet": "a. 045\u00b0 b. 135\u00b0 c. 225\u00b0 d. 315\u00b0 11. The wavelength corresponding to a frequency of 15 625 MHz is: a. 1.92 m b. 19.2 m c. 1.92 cm d. 19.2 cm 12. Which frequency band is a wavelength of 1200 m? a. UHF b..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 20,
+        "score": 0.8,
+        "snippet": "a. 045\u00b0 b. 135\u00b0 c. 225\u00b0 d. 315\u00b0 11. The wavelength corresponding to a frequency of 15 625 MHz is: a. 1.92 m b. 19.2 m c. 1.92 cm d. 19.2 cm 12. Which frequency band is a wavelength of 1200 m? a. UHF b..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 19,
+        "score": 0.7,
+        "snippet": "c. the plane of the electrical or magnetic field dependent on the plane of the aerial d. none of the above 4. If the wavelength of a radio wave is 3.75 metres, the frequency is: a. 80 kHz b. 8 MHz c. ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 19,
+        "score": 0.6,
+        "snippet": "c. the plane of the electrical or magnetic field dependent on the plane of the aerial d. none of the above 4. If the wavelength of a radio wave is 3.75 metres, the frequency is: a. 80 kHz b. 8 MHz c. ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 12,
+        "score": 0.5,
+        "snippet": "Properties of Radio Waves 1 6 1Properties of Radio Waves Wavelength The speed of radio waves (c) is the same as the speed of light (which is also EM radiation) and is approximately: 300 000 000 ms-1 (..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "If the wavelength is 1515 m, what is the corresponding frequency?",
+    "expected": null,
+    "answer": "Answer:\n121.5 MHz\n\nCitations:\n- Examples: 2, Page 1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 20,
+        "score": 0.9,
+        "snippet": "a. 045\u00b0 b. 135\u00b0 c. 225\u00b0 d. 315\u00b0 11. The wavelength corresponding to a frequency of 15 625 MHz is: a. 1.92 m b. 19.2 m c. 1.92 cm d. 19.2 cm 12. Which frequency band is a wavelength of 1200 m? a. UHF b..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 20,
+        "score": 0.8,
+        "snippet": "a. 045\u00b0 b. 135\u00b0 c. 225\u00b0 d. 315\u00b0 11. The wavelength corresponding to a frequency of 15 625 MHz is: a. 1.92 m b. 19.2 m c. 1.92 cm d. 19.2 cm 12. Which frequency band is a wavelength of 1200 m? a. UHF b..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 13,
+        "score": 0.7,
+        "snippet": "the wavelength corresponding to a frequency of 357 kHz. Noting that 375 kHz = 0.375 MHz the calculation is: c f \u03bb = = 300 \u00d7 106 121.5 \u00d7 106 = 2.47 m 300 \u00d7 106 1515 = 198 kHzc \u03bb f = = = 198 000 Hz = 19..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 13,
+        "score": 0.6,
+        "snippet": "the wavelength corresponding to a frequency of 357 kHz. Noting that 375 kHz = 0.375 MHz the calculation is: c f \u03bb = = 300 \u00d7 106 121.5 \u00d7 106 = 2.47 m 300 \u00d7 106 1515 = 198 kHzc \u03bb f = = = 198 000 Hz = 19..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 13,
+        "score": 0.5,
+        "snippet": "1 7 Properties of Radio Waves 1 Properties of Radio Waves Examples: 1. If the frequency of a radio wave is 121.5 MHz calculate the wavelength. 2. If the wavelength is 1515 m, what is the corresponding..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the standard mass for checked baggage on a domestic flight with 20 or more seats?",
+    "expected": null,
+    "answer": "Answer:\nThis information is not available in the provided document(s).",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 10,
+        "score": 0.9,
+        "snippet": "or 3. other standard masses acceptable to the Authority. (b) An operator must correct the dry operating mass to account for any addit ional baggage. The position of this additional baggage must be acc..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 10,
+        "score": 0.8,
+        "snippet": "or 3. other standard masses acceptable to the Authority. (b) An operator must correct the dry operating mass to account for any addit ional baggage. The position of this additional baggage must be acc..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 25,
+        "score": 0.7,
+        "snippet": "Questions 1 19 Questions 1 22. When computing the mass of passengers and baggage for an aircraft with 19 seats or less: 1. the standard masses in table 2 apply 2. if hand baggage is accounted for sepa..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 25,
+        "score": 0.6,
+        "snippet": "Questions 1 19 Questions 1 22. When computing the mass of passengers and baggage for an aircraft with 19 seats or less: 1. the standard masses in table 2 apply 2. if hand baggage is accounted for sepa..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 17,
+        "score": 0.5,
+        "snippet": "graph (a)1.. For baggage, the relative confidence range (accuracy) amoun ts to 1 %. A minimum of 2 000 pieces of checked baggage must be weighed. (c) Determination of revised standard mass values for ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "How should an operator determine the mass of passengers on a flight with less than 10 seats?",
+    "expected": null,
+    "answer": "Answer:\nA verbal statement by, or on behalf of, each passenger and adding to it a predetermined constant to account for hand baggage.\n\nCitations:\n- OPS 1.620 Mass values for passengers and baggage (a), Page 131",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 25,
+        "score": 0.9,
+        "snippet": "with twenty seats or more: 1. table 1 applies 2. table 2 applies 3. table 3 applies 4. baggage mass is categorized by destination 5. baggage mass is categorized by gender a. 1, 3 and 4 only b. 2, 3 an..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 25,
+        "score": 0.8,
+        "snippet": "with twenty seats or more: 1. table 1 applies 2. table 2 applies 3. table 3 applies 4. baggage mass is categorized by destination 5. baggage mass is categorized by gender a. 1, 3 and 4 only b. 2, 3 an..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 17,
+        "score": 0.7,
+        "snippet": "with 20 or more passenger seats, these averages apply as re vised standard male and female mass values. 3. On smaller aeroplanes, the following increments must be added to the average passenger mass t..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 17,
+        "score": 0.6,
+        "snippet": "with 20 or more passenger seats, these averages apply as re vised standard male and female mass values. 3. On smaller aeroplanes, the following increments must be added to the average passenger mass t..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 10,
+        "score": 0.5,
+        "snippet": "or 3. other standard masses acceptable to the Authority. (b) An operator must correct the dry operating mass to account for any addit ional baggage. The position of this additional baggage must be acc..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What must an operator do if a significant number of passengers are expected to exceed the standard passenger mass?",
+    "expected": null,
+    "answer": "An operator must determine the actual mass of such passengers by weighing or by adding an adequate mass increment.\n\nCitations:\n- EN Official Journal of the European Union L 254/125, Page (not specified)",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 11,
+        "score": 0.9,
+        "snippet": "number of passengers whose masses, including hand baggage, are expected to exceed the standard passenger mass, an operator must determin e the actual mass of such passengers by weighing or by adding a..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 11,
+        "score": 0.8,
+        "snippet": "number of passengers whose masses, including hand baggage, are expected to exceed the standard passenger mass, an operator must determin e the actual mass of such passengers by weighing or by adding a..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 11,
+        "score": 0.7,
+        "snippet": "in advance. He must also subm it for approval a detailed weighing survey plan and apply the statistical analysis method given in Appendix 1 to OPS 1. 620 (g). After verification and approval by the Au..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 11,
+        "score": 0.6,
+        "snippet": "in advance. He must also subm it for approval a detailed weighing survey plan and apply the statistical analysis method given in Appendix 1 to OPS 1. 620 (g). After verification and approval by the Au..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.5,
+        "snippet": "of the aeroplane mass and balance. 3. An operator must comply with additional structural limits such as the fl oor strength limitations, the maximum load per running metre, the maximum mass per cargo ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the purpose of mass and balance documentation before each flight?",
+    "expected": null,
+    "answer": "Answer:\nThe purpose of mass and balance documentation before each flight is to enable the commander to determine that the load and its distribution does not exceed the mass and balance limits of the aeroplane.\n\nCitations:\n- EU-OPS 1 - Extract 1 6, OPS 1.625",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "EU-OPS 1 - Extract 1 6 1EU-OPS 1 - Extract OPS 1.625 Mass and balance documentation (See Appendix 1 to OPS 1.625) (a) An operator shall establish mass and balance documentation prior to ea ch flight s..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "EU-OPS 1 - Extract 1 6 1EU-OPS 1 - Extract OPS 1.625 Mass and balance documentation (See Appendix 1 to OPS 1.625) (a) An operator shall establish mass and balance documentation prior to ea ch flight s..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 40,
+        "score": 0.7,
+        "snippet": "Definitions and Calculations 2 34 2Definitions and Calculations Weighing of Aircraft Aircraft are weighed on specialized weighing equipment in a draught free hangar at periods specified in EU-OPS 1, S..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 40,
+        "score": 0.6,
+        "snippet": "Definitions and Calculations 2 34 2Definitions and Calculations Weighing of Aircraft Aircraft are weighed on specialized weighing equipment in a draught free hangar at periods specified in EU-OPS 1, S..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 40,
+        "score": 0.5,
+        "snippet": "equipment that occur in the period between each weigh are recorded in the aeroplane\u2019s technical log and, as they vary from the equipment listed on the previous weighing schedule, they have to be accou..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "How is the location indicator for London Heathrow represented?",
+    "expected": null,
+    "answer": "Answer:\nEGLD\n\nCitations:\n- AIP PART 3, AERODROMES (AD) AIP Gen - Location Indicators GEN 2.4 - LOCATION INDICATORS ENCODE",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 10,
+        "score": 0.9,
+        "snippet": "III - AIP PART 3, AERODROMES (AD) AIP Gen - Location Indicators GEN 2.4 - LOCATION INDICATORS ENCODE Location Indicator Location Indicator Location Indicator Aberdeen EGPD Culdrose EGDR Hucknall EGNA ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 10,
+        "score": 0.8,
+        "snippet": "III - AIP PART 3, AERODROMES (AD) AIP Gen - Location Indicators GEN 2.4 - LOCATION INDICATORS ENCODE Location Indicator Location Indicator Location Indicator Aberdeen EGPD Culdrose EGDR Hucknall EGNA ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 168,
+        "score": 0.7,
+        "snippet": "Questions 10 162 10Questions Refer to the relevant JM Charts/Legends and answer the following: Reference LONDON, UK HEATHROW SID, MIDHURST DEPARTURES. 1. Itemize the speed control procedure. 2. State ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 168,
+        "score": 0.6,
+        "snippet": "Questions 10 162 10Questions Refer to the relevant JM Charts/Legends and answer the following: Reference LONDON, UK HEATHROW SID, MIDHURST DEPARTURES. 1. Itemize the speed control procedure. 2. State ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 157,
+        "score": 0.5,
+        "snippet": "39. 40. 41. AIR REGULATIONS When taxiing on a surface with white markings, you are rolling on a: A) Movement Area B) Runway C) Clearway What colour are apron safety line markings? A) White B) Red C) A..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What information is provided by the Flight Information Service (FIS) at an aerodrome?",
+    "expected": null,
+    "answer": "Answer:\nInformation useful for the safe and efficient conduct of flights in the Aerodrome Traffic Zone (ATZ).\n\nCitations:\n- PH 0730-1600 (Summer) Figure 1.2 Extract from AD 2 UK AIP, Page Not specified",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "PH 0730-1600 (Summer) Figure 1.2 Extract from AD 2 UK AIP. The Flight Information Service (FIS) (Figure 1.2) is provided at aerodromes to give information useful for the safe and efficient conduct of ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "7-Flight-Planning-and-Monitoring-2014.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "PH 0730-1600 (Summer) Figure 1.2 Extract from AD 2 UK AIP. The Flight Information Service (FIS) (Figure 1.2) is provided at aerodromes to give information useful for the safe and efficient conduct of ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 72,
+        "score": 0.7,
+        "snippet": "air traffic services units. Scope of Flight Information Service Flight information service shall include the provision of pertinent: : a) SIGMET and AIRMET information; AIRMET is not provided in India..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 72,
+        "score": 0.6,
+        "snippet": "air traffic services units. Scope of Flight Information Service Flight information service shall include the provision of pertinent: : a) SIGMET and AIRMET information; AIRMET is not provided in India..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 72,
+        "score": 0.5,
+        "snippet": "the aerodrome movement areas when they ate affected by snow, ice or significant depth of water; f) information on unmanned free balloons; and of any other information likely to affect safety. Flight i..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the significance of the tropopause height for pilots?",
+    "expected": null,
+    "answer": "Answer:\nThe significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \n\nCitations:\n- The Atmosphere 1 6 1, Page 23",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "The Atmosphere 1 6 1The Atmosphere The Significance of Tropopause Height The significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \u2022 the presence o..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "The Atmosphere 1 6 1The Atmosphere The Significance of Tropopause Height The significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \u2022 the presence o..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 559,
+        "score": 0.7,
+        "snippet": "than 10 km 23. In the areas of the ITCZ why are the heights of the tropopause not reported? a. Because it is too cold b. Because it cannot be measured c. Because it is likely to be above your FL d. Be..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 559,
+        "score": 0.6,
+        "snippet": "than 10 km 23. In the areas of the ITCZ why are the heights of the tropopause not reported? a. Because it is too cold b. Because it cannot be measured c. Because it is likely to be above your FL d. Be..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Meteorology full book.pdf",
+        "page": 613,
+        "score": 0.5,
+        "snippet": "height of the tropopause at the Equator? a. 16 km b. 11 km c. 5 km d. 3 km 383. The tropopause is lower: a. in summer in mid latitudes b. at the North Pole than at the Equator c. in summer at the Equa..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "If the actual temperature at 18,000 ft is -27\u00b0C, what is the ISA deviation?",
+    "expected": null,
+    "answer": "Answer:\nISA Deviation = -27 - (-21) = -6\u00b0\n\nCitations:\n- The Atmosphere 1 8 1, Note: Remember the temperature is isothermal above 36 000 ft (11 km) in the ISA at -57\u00b0C.",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 14,
+        "score": 0.9,
+        "snippet": "= 15 - 2 \u00d7 18 = -21\u00b0C Note: Remember the temperature is isothermal above 36 000 ft (11 km) in the ISA at -57\u00b0C. Now to find the deviation from ISA we subtract the ISA temperature from the actual tempe..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 14,
+        "score": 0.8,
+        "snippet": "= 15 - 2 \u00d7 18 = -21\u00b0C Note: Remember the temperature is isothermal above 36 000 ft (11 km) in the ISA at -57\u00b0C. Now to find the deviation from ISA we subtract the ISA temperature from the actual tempe..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 14,
+        "score": 0.7,
+        "snippet": "The Atmosphere 1 8 1The Atmosphere ISA Deviation To determine true altitude and for the assessment of performance data it is necessary to determine the temperature deviation from the ISA at any specif..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 14,
+        "score": 0.6,
+        "snippet": "The Atmosphere 1 8 1The Atmosphere ISA Deviation To determine true altitude and for the assessment of performance data it is necessary to determine the temperature deviation from the ISA at any specif..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Meteorology full book.pdf",
+        "page": 20,
+        "score": 0.5,
+        "snippet": "Answers 1 14 1Answers Answers 1 2 3 4 5 6 7 8 9 10 11 12 a b c a b b d c a b d a 13 14 15 16 17 18 19 20 21 22 23 24 d b c b b c b c a b c b Answers to Questions on page 8 Height (ft) Temperature (\u00b0C)..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the main ergonomic consideration for instrument design?",
+    "expected": null,
+    "answer": "Answer:\nDesigning instruments that are unlikely to be misread and locating them in a layout that facilitates easy and correct interpretation of the information displayed.\n\nCitations:\n- Figure 1.6, Page (no page number specified)",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.9,
+        "snippet": "feet and the smallest pointer will cover 100 000 feet, each division representing 10 000 feet. Figure 1.6 indicates a height of 25 950 ft. Ergonomy Ergonomy (also known as human engineering) is the sc..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.8,
+        "snippet": "feet and the smallest pointer will cover 100 000 feet, each division representing 10 000 feet. Figure 1.6 indicates a height of 25 950 ft. Ergonomy Ergonomy (also known as human engineering) is the sc..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.7,
+        "snippet": "Good downward view. Just right, optimum view of outside and instruments. Too low, good view of instruments but poor forward and downward view. Once the design eye position has been set, the size of th..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.6,
+        "snippet": "Good downward view. Just right, optimum view of outside and instruments. Too low, good view of instruments but poor forward and downward view. Once the design eye position has been set, the size of th..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.5,
+        "snippet": "HUMAN PERFORMANCE AND LIMITATIONS Anthropometry. This is the study of the human measurement. The information is grouped into: \u00a2 Static measurements. \u00a2 Dynamic measurements. * Contour surface measureme..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the function of a 'Basic T' instrument layout?",
+    "expected": null,
+    "answer": "Answer:\nThe introduction of the \u2018basic six\u2019 developments in aircraft instruments and operations led to the introduction of the \u2018basic T\u2019.\n\nCitations:\n- Figure 1.8, The \u2018Basic T\u2019 instrument layout",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.9,
+        "snippet": "to be misread and locating them in a layout that facilitates easy and correct interpretation of the information displayed. Standard layouts came to be adopted. Location The \u2018flying\u2019 instruments which ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.8,
+        "snippet": "to be misread and locating them in a layout that facilitates easy and correct interpretation of the information displayed. Standard layouts came to be adopted. Location The \u2018flying\u2019 instruments which ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Instruments.pdf",
+        "page": 12,
+        "score": 0.7,
+        "snippet": "Characteristics and General Definitions 1 6 1Characteristics and General Definitions Figure 1.8 The \u2018Basic T\u2019 instrument layout Figure 1.9 The basic instrument panel of a Piper PA 34 Seneca..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Instruments.pdf",
+        "page": 12,
+        "score": 0.6,
+        "snippet": "Characteristics and General Definitions 1 6 1Characteristics and General Definitions Figure 1.8 The \u2018Basic T\u2019 instrument layout Figure 1.9 The basic instrument panel of a Piper PA 34 Seneca..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.5,
+        "snippet": "should be provided by a 5 point harness with a negative \u2018@\u2019 strap. Hardware, Displays. Presentation Requirements. The basic choice for type of instrument display is between a digital or an analogue di..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "How is parallax error caused in instrument reading?",
+    "expected": null,
+    "answer": "Answer:\nThis information is not available in the provided document(s).",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Instruments.pdf",
+        "page": 14,
+        "score": 0.9,
+        "snippet": "t in mind. This is the anticipated position that the pilot\u2019s eye will occupy when viewing the instrument under normal conditions. If the instrument has a design where there is a reference mark or inde..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Instruments.pdf",
+        "page": 14,
+        "score": 0.8,
+        "snippet": "t in mind. This is the anticipated position that the pilot\u2019s eye will occupy when viewing the instrument under normal conditions. If the instrument has a design where there is a reference mark or inde..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Instruments.pdf",
+        "page": 67,
+        "score": 0.7,
+        "snippet": "true static pressure outside the aircraft, as described in the chapter on Pressure Heads. The error is usually small but increases at high Mach numbers (and, consequently, at high altitudes usually as..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Instruments.pdf",
+        "page": 67,
+        "score": 0.6,
+        "snippet": "true static pressure outside the aircraft, as described in the chapter on Pressure Heads. The error is usually small but increases at high Mach numbers (and, consequently, at high altitudes usually as..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 48,
+        "score": 0.5,
+        "snippet": "conditions, flight at any other height will cause errors. ASI Definitions and Errors Instrument Error . Manufacturing imperfections and usage result in small errors which are determined on the ground ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the standard pressure datum for flight levels?",
+    "expected": null,
+    "answer": "Answer:\n1013.25 hPa \n\nCitations:\n- The Pressure Altimeter 5 64 5, Standard Setting",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "accurate information regarding high altitude hazards, but it is important that they should be aware of these hazards and prepared to take the necessary re-planning action. The International Standard A..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "accurate information regarding high altitude hazards, but it is important that they should be aware of these hazards and prepared to take the necessary re-planning action. The International Standard A..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Instruments.pdf",
+        "page": 70,
+        "score": 0.7,
+        "snippet": "The Pressure Altimeter 5 64 5The Pressure Altimeter Standard Datum Settings Standard Setting When 1013.25 hPa is set on the subscale, the altimeter reading is called \u201cPressure Altitude\u201d. If 1013.25 hP..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Instruments.pdf",
+        "page": 70,
+        "score": 0.6,
+        "snippet": "The Pressure Altimeter 5 64 5The Pressure Altimeter Standard Datum Settings Standard Setting When 1013.25 hPa is set on the subscale, the altimeter reading is called \u201cPressure Altitude\u201d. If 1013.25 hP..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 136,
+        "score": 0.5,
+        "snippet": "Performance - Introduction 1 6 1Performance - Introduction Fixed Pitch Propeller A propeller, the pitch of which cannot be changed. Flap Extended Speed The highest speed permissible with wing flaps in..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the definition of 'Dead Reckoning (DR) Navigation'?",
+    "expected": null,
+    "answer": "Answer:\nThe estimating or determining of position by advancing an earlier known position by the application of direction, time and speed data.\n\nCitations:\n- , Page 5",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "special meteorological reports (SPECI), aerodrome forecasts (TAF), SIGMET, special air-reports not covered by a SIGMET and, where available, AIRMET via data link. Dead Reckoning (DR) Navigation. The e..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "special meteorological reports (SPECI), aerodrome forecasts (TAF), SIGMET, special air-reports not covered by a SIGMET and, where available, AIRMET via data link. Dead Reckoning (DR) Navigation. The e..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 233,
+        "score": 0.7,
+        "snippet": "using all aids available (VOR/DME, VDF, radar fix, or visual fix). \u2022 If restricted to visual (map reading) methods, calculate a DR position. (DR = \u2018Deduced Reckoning\u2019, commonly known as \u2018Dead Reckonin..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 233,
+        "score": 0.6,
+        "snippet": "using all aids available (VOR/DME, VDF, radar fix, or visual fix). \u2022 If restricted to visual (map reading) methods, calculate a DR position. (DR = \u2018Deduced Reckoning\u2019, commonly known as \u2018Dead Reckonin..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 254,
+        "score": 0.5,
+        "snippet": "referenced Inertial Navigation System (INS) in flight, provides compensation for: a. aircraft manoeuvres, real wander, apparent wander, transport wander b. coriolis, real wander, apparent wander, tran..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the function of a Flight Information Centre (FIC)?",
+    "expected": null,
+    "answer": "Answer:\nA unit established to provide flight information service and alerting service.\n\nCitations:\n- 14, Definition: Flight Information Centre (FIC)",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 13,
+        "score": 0.9,
+        "snippet": "to hover or landing is completed and from which the take-off manoeuvre is commenced. Where the FATO is to be used by performance Class 1 helicopters, the defined area includes the rejected take-off ar..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 13,
+        "score": 0.8,
+        "snippet": "to hover or landing is completed and from which the take-off manoeuvre is commenced. Where the FATO is to be used by performance Class 1 helicopters, the defined area includes the rejected take-off ar..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 8,
+        "score": 0.7,
+        "snippet": "DEFINITIONS AND ABBREVIATIONS Aeronautical Information Circular (AIC). A notice containing information that does not qualify for the origination of a NOTAM or for inclusion in the AIP, but which relat..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 8,
+        "score": 0.6,
+        "snippet": "DEFINITIONS AND ABBREVIATIONS Aeronautical Information Circular (AIC). A notice containing information that does not qualify for the origination of a NOTAM or for inclusion in the AIP, but which relat..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 118,
+        "score": 0.5,
+        "snippet": "AERONAUTICAL INFORMATION SERVICES Whene. er major changes are planned and where advance notice is desirable and practicable, information published in paper copy form should be distributed by the AIS u..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the main hazard of ozone at high altitudes?",
+    "expected": null,
+    "answer": "Answer:\nAbove 50 000 ft, normal concentrations of ozone exceed tolerable limits and air needs to be filtered before entering the cabin.\n\nCitations:\n- The Atmosphere 1 6 1, Page N/A",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "Hazards As aircraft operating altitudes increase, so concentrations of OZONE and COSMIC RADIATION become of greater importance to the aviator. Above 50 000 ft, normal concentrations of ozone exceed to..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "Hazards As aircraft operating altitudes increase, so concentrations of OZONE and COSMIC RADIATION become of greater importance to the aviator. Above 50 000 ft, normal concentrations of ozone exceed to..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.7,
+        "snippet": "The Atmosphere 1 6 1The Atmosphere The Significance of Tropopause Height The significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \u2022 the presence o..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.6,
+        "snippet": "The Atmosphere 1 6 1The Atmosphere The Significance of Tropopause Height The significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \u2022 the presence o..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Meteorology full book.pdf",
+        "page": 10,
+        "score": 0.5,
+        "snippet": "associated with the lower levels of the atmosphere no longer exist and gravitational separation of the gases occurs. Although the trace of ozone in the atmosphere is important as a shield against ultr..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "What is the main difference between analogue and digital instrument displays?",
+    "expected": null,
+    "answer": "Answer:\nThe main difference between analogue and digital instrument displays is that analogue displays use a pointer on a dial, whereas digital displays use a row of numbers.\n\nCitations:\n- , Page 1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Instruments.pdf",
+        "page": 13,
+        "score": 0.9,
+        "snippet": "1 7 Characteristics and General Definitions 1 Characteristics and General Definitions Presentations can be in analogue or digital form. Analogue is, typically, a pointer on a dial whereas digital is a..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Instruments.pdf",
+        "page": 13,
+        "score": 0.8,
+        "snippet": "1 7 Characteristics and General Definitions 1 Characteristics and General Definitions Presentations can be in analogue or digital form. Analogue is, typically, a pointer on a dial whereas digital is a..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.7,
+        "snippet": "should be provided by a 5 point harness with a negative \u2018@\u2019 strap. Hardware, Displays. Presentation Requirements. The basic choice for type of instrument display is between a digital or an analogue di..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.6,
+        "snippet": "should be provided by a 5 point harness with a negative \u2018@\u2019 strap. Hardware, Displays. Presentation Requirements. The basic choice for type of instrument display is between a digital or an analogue di..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 317,
+        "score": 0.5,
+        "snippet": "the computer input device. Digital to Analogue Conversion (D to A) When a digital computer has to pass information to an analogue device the process is reversed and a Digital to Analogue Converter is ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Explain why the Sexagesimal system is preferred over the cardinal/quadrantal system in air navigation.",
+    "expected": null,
+    "answer": "Answer:\nThe Sexagesimal system is preferred over the cardinal/quadrantal system in air navigation because it allows for precise definition of direction, which is required in air navigation. The use of 000\u00b0 or 360\u00b0 for North and the subsequent rotation to define East, South, and West provides a more accurate representation of directions.\n\nCitations:\n- None",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 11,
+        "score": 0.9,
+        "snippet": "Direction, Latitude and Longitude 1 5 Direction, Latitude and Longitude 1 Figure 1.3 Earth\u2019s rotation \u2018plan view\u2019 Figure 1.4 The system of Cardinal and Quadrantal directions was widely used in maritim..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 11,
+        "score": 0.8,
+        "snippet": "Direction, Latitude and Longitude 1 5 Direction, Latitude and Longitude 1 Figure 1.3 Earth\u2019s rotation \u2018plan view\u2019 Figure 1.4 The system of Cardinal and Quadrantal directions was widely used in maritim..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 294,
+        "score": 0.7,
+        "snippet": "to represent the shapes of small areas reasonably accurately. All the other ideal properties can be obtained on charts, but unfortunately not together on the same chart . However, not all of them are ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 294,
+        "score": 0.6,
+        "snippet": "to represent the shapes of small areas reasonably accurately. All the other ideal properties can be obtained on charts, but unfortunately not together on the same chart . However, not all of them are ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 11,
+        "score": 0.5,
+        "snippet": "system utilizes the fact that a clockwise rotation of direction from North through East, South and West and back to North is a circle of 360 degrees. If North is defined as 000\u00b0, East becomes 090\u00b0, So..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Analyze the impact of tropopause height variations on flight planning.",
+    "expected": null,
+    "answer": "Answer:\nThe significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \n\nCitations:\n- The Atmosphere 1 6 1, Page 23",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "The Atmosphere 1 6 1The Atmosphere The Significance of Tropopause Height The significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \u2022 the presence o..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "The Atmosphere 1 6 1The Atmosphere The Significance of Tropopause Height The significance of the tropopause height is that it usually marks: \u2022 the maximum height of significant cloud. \u2022 the presence o..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 559,
+        "score": 0.7,
+        "snippet": "than 10 km 23. In the areas of the ITCZ why are the heights of the tropopause not reported? a. Because it is too cold b. Because it cannot be measured c. Because it is likely to be above your FL d. Be..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 559,
+        "score": 0.6,
+        "snippet": "than 10 km 23. In the areas of the ITCZ why are the heights of the tropopause not reported? a. Because it is too cold b. Because it cannot be measured c. Because it is likely to be above your FL d. Be..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Meteorology full book.pdf",
+        "page": 448,
+        "score": 0.5,
+        "snippet": "upper easterlies apply over the whole route. Also in this region, summer high temperatures in the land mass of Asia cause a reversal of the south-north temperature gradient. Aloft, with warm air to th..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Discuss the ergonomic considerations in the evolution from the 'basic six' to the 'basic T' instrument layout.",
+    "expected": null,
+    "answer": "Answer:\nThe text does not provide explicit information on discussing the ergonomic considerations in the evolution from the 'basic six' to the 'basic T' instrument layout. It only mentions that standard layouts were adopted for instruments and systems, but it does not elaborate on the specific ergonomic considerations.\n\nCitations:\n- None",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.9,
+        "snippet": "to be misread and locating them in a layout that facilitates easy and correct interpretation of the information displayed. Standard layouts came to be adopted. Location The \u2018flying\u2019 instruments which ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.8,
+        "snippet": "to be misread and locating them in a layout that facilitates easy and correct interpretation of the information displayed. Standard layouts came to be adopted. Location The \u2018flying\u2019 instruments which ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.7,
+        "snippet": "feet and the smallest pointer will cover 100 000 feet, each division representing 10 000 feet. Figure 1.6 indicates a height of 25 950 ft. Ergonomy Ergonomy (also known as human engineering) is the sc..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Instruments.pdf",
+        "page": 11,
+        "score": 0.6,
+        "snippet": "feet and the smallest pointer will cover 100 000 feet, each division representing 10 000 feet. Figure 1.6 indicates a height of 25 950 ft. Ergonomy Ergonomy (also known as human engineering) is the sc..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 12,
+        "score": 0.5,
+        "snippet": "Characteristics and General Definitions 1 6 1Characteristics and General Definitions Figure 1.8 The \u2018Basic T\u2019 instrument layout Figure 1.9 The basic instrument panel of a Piper PA 34 Seneca..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Evaluate the importance of accurate mass and balance documentation for flight safety.",
+    "expected": null,
+    "answer": "Answer:\nThe accuracy of mass and balance documentation is crucial for ensuring flight safety. Inaccurate or incomplete documentation can lead to incorrect weight calculations, which can affect the performance of the aircraft and compromise safety.\n\nCitations:\n- EU-OPS 1, Page 5",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 147,
+        "score": 0.9,
+        "snippet": "Piston Mass : > 5700 kg or Passenger Seats: > 9 A A C Mass : \u2264 5700 kg and Passengers Seats : \u22649 A B B Performance Expressions Any class of aeroplane operated in the public transport role must adhere ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 147,
+        "score": 0.8,
+        "snippet": "Piston Mass : > 5700 kg or Passenger Seats: > 9 A A C Mass : \u2264 5700 kg and Passengers Seats : \u22649 A B B Performance Expressions Any class of aeroplane operated in the public transport role must adhere ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.7,
+        "snippet": "certain number of aeroplanes define d in the Table below: Number of aeroplanes in the fleet Minimum number of weighings 2o r3 N 4 to 9 (n + 3)/2 10 or more (n + 51)/10 (ii) In choosing the aeroplanes ..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.6,
+        "snippet": "certain number of aeroplanes define d in the Table below: Number of aeroplanes in the fleet Minimum number of weighings 2o r3 N 4 to 9 (n + 3)/2 10 or more (n + 51)/10 (ii) In choosing the aeroplanes ..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 14,
+        "score": 0.5,
+        "snippet": "as: (A) checking for completeness of the aeroplane and equipment; (B) determining that fluids are properly accounted for; (C) ensuring that the aeroplane is clean; and (D) ensuring that weighing is ac..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "How does the use of circular polarization in radar systems help eliminate clutter caused by precipitation?",
+    "expected": null,
+    "answer": "Answer:\nWhen energy is reflected from water droplets, the circularity of circularly polarized waves is reversed. This reversal eliminates 'clutter' caused by precipitation.\n\nCitations:\n- Radar Principles 11 182 11",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 10,
+        "score": 0.9,
+        "snippet": "or a simple dipole aerial. There are two significant advantages. Firstly in radar systems, if circular polarization is used, when the energy is reflected from water droplets the circularity is reverse..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 10,
+        "score": 0.8,
+        "snippet": "or a simple dipole aerial. There are two significant advantages. Firstly in radar systems, if circular polarization is used, when the energy is reflected from water droplets the circularity is reverse..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 10,
+        "score": 0.7,
+        "snippet": "signal strength from an incoming radio wave it is essential the receiving aerial is in the same plane as the polarization of the wave, so a vertically polarized radio wave would require a vertical aer..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 10,
+        "score": 0.6,
+        "snippet": "signal strength from an incoming radio wave it is essential the receiving aerial is in the same plane as the polarization of the wave, so a vertically polarized radio wave would require a vertical aer..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "11-radio-navigation-2014.pdf",
+        "page": 188,
+        "score": 0.5,
+        "snippet": "Radar Principles 11 182 11Radar Principles..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Synthesize the relationship between atmospheric pressure, temperature, and flight level determination.",
+    "expected": null,
+    "answer": "Answer:\nThe relationship between atmospheric pressure, temperature, and flight level determination is as follows: Atmospheric pressure decreases with altitude throughout the atmosphere. Temperature decreases with altitude in the Troposphere. The altimeter measures atmospheric pressure at a given altitude, but does not measure actual altitude. To determine flight level, pilots must correct for the decrease in atmospheric pressure with altitude using the International Standard Atmosphere (ISA) and the Combined Gas Law.\n\nCitations:\n- The Navigation Computer - TAS and Altitude Conversions 6 108 6\n- The Variation of Pressure and Temperature with Altitude",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 114,
+        "score": 0.9,
+        "snippet": "The Navigation Computer - TAS and Altitude Conversions 6 108 6The Navigation Computer - TAS and Altitude Conversions You should also remember from your Piston Engine lectures that: The \u201cCombined Gas L..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "10-General-Navigation-2014 (1).pdf",
+        "page": 114,
+        "score": 0.8,
+        "snippet": "The Navigation Computer - TAS and Altitude Conversions 6 108 6The Navigation Computer - TAS and Altitude Conversions You should also remember from your Piston Engine lectures that: The \u201cCombined Gas L..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 289,
+        "score": 0.7,
+        "snippet": "the key components of the lower atmosphere... Nitrogen - 78.084% Oxygen - 20.95% Argon - 0.934% Carbon Dioxide - 0.036% Neon - 0.0018% Helium - 0.0005% Methane - 0.00017% Hydrogen - 0.00005% Nitrous O..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 289,
+        "score": 0.6,
+        "snippet": "the key components of the lower atmosphere... Nitrogen - 78.084% Oxygen - 20.95% Argon - 0.934% Carbon Dioxide - 0.036% Neon - 0.0018% Helium - 0.0005% Methane - 0.00017% Hydrogen - 0.00005% Nitrous O..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 31,
+        "score": 0.5,
+        "snippet": "combustion, the fuel/air ratio has to be carefully controlled. If the air is dense, more fuel will be provided and more power will be available. However, if the air is less dense, less fuel will be pr..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Propose a method for an operator to update fleet mass values in compliance with regulations.",
+    "expected": null,
+    "answer": "Answer:\nThe individual mass and centre of gravity (CG) position of each aeroplane shall be re-established periodically. The maximum interval between two weighings must be defined by the operator and must meet the requirements of OPS 1.605 (b). In addition, the mass and the CG of each aeroplane shall be re-established either by: (A) Weighing; or (B) Calculation, if the operator is able to provide the necessary justification to prove the validity of the method of calculation chosen.\n\nCitations:\n- OPS 1.605 (b), Page N/A",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 19,
+        "score": 0.9,
+        "snippet": "documentation. The maximum allowed change in the number of passengers or hold load accept- able as a last minute change must be specified in the Operations Manual. If t his number is exceeded, new mas..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 19,
+        "score": 0.8,
+        "snippet": "documentation. The maximum allowed change in the number of passengers or hold load accept- able as a last minute change must be specified in the Operations Manual. If t his number is exceeded, new mas..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 13,
+        "score": 0.7,
+        "snippet": "operator unless more than four years have elapsed since the last weighing. (ii) The individual mass and centre of gravity (CG) position of each aeropl ane shall be re-established periodi- cally. The m..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 13,
+        "score": 0.6,
+        "snippet": "operator unless more than four years have elapsed since the last weighing. (ii) The individual mass and centre of gravity (CG) position of each aeropl ane shall be re-established periodi- cally. The m..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "6-mass-and-balance-and-performance-2014.pdf",
+        "page": 19,
+        "score": 0.5,
+        "snippet": "of the load including passengers, baggage, freight and ballast; (I) the take-off mass, landing mass and zero fuel mass; (J) the load distribution; (K) the applicable aeroplane CG positions; and (L) th..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Analyze the significance of NOTAM categories for international and domestic flight operations.",
+    "expected": null,
+    "answer": "Answer:\nThe NOTAM categories are significant for international and domestic flight operations as they provide critical information on changes or unserviceability of aeronautical facilities, affecting military controlled airfields utilized by domestic flights (Series D) and general and lasting character affecting aircraft operations in general (Series G). These categories help pilots plan safe and efficient flights by providing timely updates on NOTAMs.\n\nCitations:\n- Context, Page 656",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 120,
+        "score": 0.9,
+        "snippet": "International distribution is given . Series D : Contain information in respect of changes / unserviceability etc , of aeronautical facilities in respect of locations of military controlled airfields ..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 120,
+        "score": 0.8,
+        "snippet": "International distribution is given . Series D : Contain information in respect of changes / unserviceability etc , of aeronautical facilities in respect of locations of military controlled airfields ..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 334,
+        "score": 0.7,
+        "snippet": "diagonal. A) Landings are prohibited and that the prohibition is liable to be prolonged. B) Special precautions must be observed in approaching to land or in landing. C) Return to starting point on th..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 334,
+        "score": 0.6,
+        "snippet": "diagonal. A) Landings are prohibited and that the prohibition is liable to be prolonged. B) Special precautions must be observed in approaching to land or in landing. C) Return to starting point on th..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 118,
+        "score": 0.5,
+        "snippet": "pre-flight planning purposes at the aerodromes/heliports shall include relevant: a) elements of the Integrated Aeronautical Information Package; b) \u2014 maps and charts. The documentation listed in a) an..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Explain how the ICAO International Standard Atmosphere (ISA) is used in aircraft design and operation.",
+    "expected": null,
+    "answer": "Answer:\nThe ICAO International Standard Atmosphere (ISA) is used in aircraft design and operation to provide a standardized set of conditions for the calibration of aircraft pressure instruments and the design and testing of aircraft. The ISA defines an 'average' atmosphere from mean sea level to 20 km, which allows for the calculation of standardized values for temperature, pressure, density, etc.\n\nCitations:\n- (Context does not specify a source)",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.9,
+        "snippet": "accurate information regarding high altitude hazards, but it is important that they should be aware of these hazards and prepared to take the necessary re-planning action. The International Standard A..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Meteorology full book.pdf",
+        "page": 12,
+        "score": 0.8,
+        "snippet": "accurate information regarding high altitude hazards, but it is important that they should be aware of these hazards and prepared to take the necessary re-planning action. The International Standard A..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Meteorology full book.pdf",
+        "page": 13,
+        "score": 0.7,
+        "snippet": "1 7 The Atmosphere1 The Atmosphere Figure 1.2 The International Standard Atmosphere (ISA)...."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Meteorology full book.pdf",
+        "page": 13,
+        "score": 0.6,
+        "snippet": "1 7 The Atmosphere1 The Atmosphere Figure 1.2 The International Standard Atmosphere (ISA)...."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 289,
+        "score": 0.5,
+        "snippet": "the key components of the lower atmosphere... Nitrogen - 78.084% Oxygen - 20.95% Argon - 0.934% Carbon Dioxide - 0.036% Neon - 0.0018% Helium - 0.0005% Methane - 0.00017% Hydrogen - 0.00005% Nitrous O..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  },
+  {
+    "question": "Evaluate the advantages and disadvantages of analogue versus digital instrument displays in aviation.",
+    "expected": null,
+    "answer": "Answer:\nDigital displays give better results for the display of purely quantitative information, while analogue displays provide more easily assessed information for displaying qualitative information. Conventional Analogue Standard \u2018T\u2019 Display provides a better picture of aircraft orientation compared to digital readouts.\n\nCitations:\n- (Context), Page 1",
+    "citations": [
+      {
+        "chunk_id": 0,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.9,
+        "snippet": "should be provided by a 5 point harness with a negative \u2018@\u2019 strap. Hardware, Displays. Presentation Requirements. The basic choice for type of instrument display is between a digital or an analogue di..."
+      },
+      {
+        "chunk_id": 1,
+        "source": "Air-Regulation-RK-BALI.pdf",
+        "page": 315,
+        "score": 0.8,
+        "snippet": "should be provided by a 5 point harness with a negative \u2018@\u2019 strap. Hardware, Displays. Presentation Requirements. The basic choice for type of instrument display is between a digital or an analogue di..."
+      },
+      {
+        "chunk_id": 2,
+        "source": "Instruments.pdf",
+        "page": 9,
+        "score": 0.7,
+        "snippet": "1 3 Characteristics and General Definitions 1 Characteristics and General Definitions Introduction Pilots receive information about the state of their aircraft and its speed, altitude, position and at..."
+      },
+      {
+        "chunk_id": 3,
+        "source": "Instruments.pdf",
+        "page": 9,
+        "score": 0.6,
+        "snippet": "1 3 Characteristics and General Definitions 1 Characteristics and General Definitions Introduction Pilots receive information about the state of their aircraft and its speed, altitude, position and at..."
+      },
+      {
+        "chunk_id": 4,
+        "source": "Instruments.pdf",
+        "page": 106,
+        "score": 0.5,
+        "snippet": "input and output carried out throughout the operation of the ADC about once every second. Maintenance BITE This enables maintenance crew to carry out checks on the ground using a Test or Test/History ..."
+      }
+    ],
+    "refusal_reason": null,
+    "grounded": true
+  }
+]

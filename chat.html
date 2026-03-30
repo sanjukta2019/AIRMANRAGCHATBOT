@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aviation Document Chatbot</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 40px auto; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px #ccc; padding: 24px; }
+        h2 { text-align: center; }
+        #chat { height: 320px; overflow-y: auto; border: 1px solid #ddd; padding: 12px; background: #fafafa; margin-bottom: 16px; border-radius: 4px; }
+        .msg { margin-bottom: 12px; }
+        .user { color: #0074d9; }
+        .bot { color: #111; }
+        .citation { font-size: 0.9em; color: #555; }
+        .debug { background: #eee; padding: 8px; border-radius: 4px; margin-top: 8px; }
+        form { display: flex; gap: 8px; }
+        input[type=text] { flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+        button { padding: 8px 16px; border: none; background: #0074d9; color: #fff; border-radius: 4px; cursor: pointer; }
+        button:disabled { background: #aaa; }
+        label { font-size: 0.95em; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Aviation Document Chatbot</h2>
+    <div id="chat"></div>
+    <form id="chatForm">
+        <input type="text" id="userInput" placeholder="Ask a question..." required autocomplete="off" />
+        <select id="sourceSelect">
+            <option value="">All PDFs</option>
+            <option value="10-General-Navigation-2014 (1).pdf">10-General-Navigation-2014 (1).pdf</option>
+            <option value="11-radio-navigation-2014.pdf">11-radio-navigation-2014.pdf</option>
+            <option value="6-mass-and-balance-and-performance-2014.pdf">6-mass-and-balance-and-performance-2014.pdf</option>
+            <option value="7-Flight-Planning-and-Monitoring-2014.pdf">7-Flight-Planning-and-Monitoring-2014.pdf</option>
+            <option value="Air-Regulation-RK-BALI.pdf">Air-Regulation-RK-BALI.pdf</option>
+            <option value="Instruments.pdf">Instruments.pdf</option>
+            <option value="Meteorology full book.pdf">Meteorology full book.pdf</option>
+        </select>
+        <button type="submit">Send</button>
+    </form>
+    <label><input type="checkbox" id="debugFlag"> Show debug chunks</label>
+</div>
+<script>
+const chat = document.getElementById('chat');
+const form = document.getElementById('chatForm');
+const input = document.getElementById('userInput');
+const debugFlag = document.getElementById('debugFlag');
+const sourceSelect = document.getElementById('sourceSelect');
+
+function appendMessage(sender, text, citations, debugChunks) {
+    const msgDiv = document.createElement('div');
+    msgDiv.className = 'msg ' + sender;
+    msgDiv.innerHTML = `<b>${sender === 'user' ? 'You' : 'Bot'}:</b> ${text}`;
+    if (citations && citations.length) {
+        msgDiv.innerHTML += '<div class="citation"><b>Citations:</b><ul>' +
+            citations.map(c => `<li>${c.source}, Page ${c.page} (Chunk ${c.chunk_id})</li>`).join('') + '</ul></div>';
+    }
+    if (debugChunks && debugChunks.length) {
+        msgDiv.innerHTML += '<div class="debug"><b>Top Retrieved Chunks:</b><ul>' +
+            debugChunks.map(c => `<li><b>${c.source}, Page ${c.page}:</b> ${c.snippet}</li>`).join('') + '</ul></div>';
+    }
+    chat.appendChild(msgDiv);
+    chat.scrollTop = chat.scrollHeight;
+}
+
+form.onsubmit = async (e) => {
+    e.preventDefault();
+    const question = input.value.trim();
+    if (!question) return;
+    appendMessage('user', question);
+    input.value = '';
+    const debug = debugFlag.checked;
+    const source = sourceSelect.value;
+    const body = { query: question, debug };
+    if (source) body.source = source;
+    try {
+        const res = await fetch('/query', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body)
+        });
+        const data = await res.json();
+        appendMessage('bot', data.answer || data.refusal_reason || '(No answer)', data.citations, data.debug_chunks);
+    } catch (err) {
+        appendMessage('bot', 'Error: ' + err.message);
+    }
+};
+</script>
+</body>
+</html>
